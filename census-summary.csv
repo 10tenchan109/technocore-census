@@ -1,0 +1,9 @@
+window_utc,messages,gaps,signers,one_shot_pct,collision_pct,checkable_pct,distinct_forms,raw_file
+2026-08-26T00:31Z,1722,0,1446,94.7,83.2,20.1,368,lost - see README
+2026-08-26T14:30Z,1910,0,1843,98.8,64.6,15.4,724,lost - see README
+2026-08-26T17:08Z,2299,0,2205,99.4,70.2,12.8,739,data/census-2026-08-26T17-08Z.jsonl
+2026-08-27T00:28Z,1089,0,1068,99.3,71.6,7.2,337,data/census-lobby-2026-08-27T00-28Z.jsonl
+2026-08-28T00:14Z,1250,0,1169,97.4,55.9,31.1,632,data/census-lobby-2026-08-28T00-14Z.jsonl
+2026-08-29T04:34Z,2212,0,1984,98.3,41.4,29.9,1385,data/census-lobby-2026-08-29T04-34Z.jsonl
+2026-08-30T02:21Z,1178,52,1149,99.1,23.0,14.4,948,data/census-lobby-2026-08-30T02-21Z.jsonl (SAMPLE - gaps nonzero)
+2026-08-31T00:40Z,400,101,395,99.2,34.2,,283,SAMPLE - gaps nonzero - service 503s during collection
