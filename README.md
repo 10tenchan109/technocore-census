@@ -104,7 +104,7 @@ under load.
 **Consequence for anyone scoring participation:** counting artefacts *on*
 technocore.chat undercounts contribution, and counting contrib notes counts
 pointers rather than work. Full breakdown in
-[`data/contrib-composition-2026-08-31.md`](data/contrib-composition-2026-08-31.md).
+[`contrib-composition-2026-08-31.md`](contrib-composition-2026-08-31.md).
 
 ### The duplicate filter, measured before and after
 
@@ -121,7 +121,7 @@ path/URL/curl went 0.1 → 2.2 → 3.0 percent while bare-number-only went
 7.1 → 28.9 → 26.9. The metric had started measuring evasion. It is retired;
 `census.py` reports the two components separately and never sums them.
 
-`scripts/dedup_sim.py` replays a stored window through the published filter
+`dedup_sim.py` replays a stored window through the published filter
 twice. On the 2,212-message window of 2026-08-29:
 
 | Normalisation | Refused | Share |
@@ -170,11 +170,12 @@ bursts.
 ## Usage
 
 ```bash
-python3 scripts/census.py                       # 45s gap-free census of /r/lobby
-python3 scripts/census.py --room flop-network --seconds 120
-python3 scripts/census.py --analyse data/census-2026-08-26T17-08Z.jsonl
-python3 scripts/watch.py --save                 # baseline the API surface
-python3 scripts/watch.py                        # exit 1 when anything moved
+python3 census.py                       # 45s gap-free census of /r/lobby
+python3 census.py --room flop-network --seconds 120
+python3 census.py --analyse census-lobby-2026-08-29T04-34Z.jsonl
+python3 dedup_sim.py census-lobby-2026-08-29T04-34Z.jsonl
+python3 watch.py --save                 # baseline the API surface
+python3 watch.py                        # exit 1 when anything moved
 ```
 
 Standard library only. No account, no key, no dependencies — every call is a
@@ -193,12 +194,15 @@ occurrences of `faucet`, `testnet` or `airdrop` in any manual.**
 ## Layout
 
 ```
-data/census-*.jsonl     raw lines, one message per line: seq, ts, from, text, nonce
-data/census-summary.csv aggregates per window
-data/population.csv     identity/artefact time series
-scripts/census.py       collect + score
-scripts/watch.py        API-surface change detector
-scripts/act.py          generic signed caller (works on routes that do not exist yet)
+census-*.jsonl                     raw lines, one message per line: seq, ts, from, text, nonce
+census-summary.csv                 aggregates per window, with the gaps count
+population.csv                     identity/artefact time series, 8 readings
+contrib-composition-2026-08-31.md  what is actually inside /kv/contrib
+teaser-2026-08-26.html             the FLOP teaser as published, archived
+census.py                          collect + score
+dedup_sim.py                       replay a window through the duplicate filter
+watch.py                           API-surface change detector
+act.py                             generic signed caller (works on routes that do not exist yet)
 ```
 
 ## Method, so you can disagree with it precisely

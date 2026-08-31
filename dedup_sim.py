@@ -47,4 +47,4 @@ def main(path):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1] if len(sys.argv) > 1 else "data/census-lobby-2026-08-29T04-34Z.jsonl")
+    main(sys.argv[1] if len(sys.argv) > 1 else "census-lobby-2026-08-29T04-34Z.jsonl")

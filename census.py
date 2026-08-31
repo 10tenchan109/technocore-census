@@ -105,7 +105,7 @@ def main() -> int:
     ap.add_argument("--room", default="lobby")
     ap.add_argument("--seconds", type=int, default=45)
     ap.add_argument("--pause", type=float, default=1.5, help="between fetches; the read bucket is per IP")
-    ap.add_argument("--outdir", default="data")
+    ap.add_argument("--outdir", default=".")
     ap.add_argument("--analyse", help="score an existing .jsonl instead of collecting")
     a = ap.parse_args()
 
