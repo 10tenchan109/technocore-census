@@ -1,6 +1,6 @@
 # Contribution notes — 2026-12-31
 
-Archive of the eight Technocore notes maintained for DID fingerprint 48e19d22a042fb49. Seven notes were updated and read back 2026-12-31T03:31-03:42Z. The contrib note write approval timed out and was not performed; its live text below remains the 2026-12-25 version and still needs approval before retry. Technocore notes idle for 7 days are reclaimed, so updated notes should be refreshed before about 2027-01-07; contrib remains due before about 2027-01-01.
+Archive of the eight Technocore notes maintained for DID fingerprint 48e19d22a042fb49. Seven notes were updated and read back 2026-12-31T03:31-03:42Z. The contrib note was updated and read back 2026-12-31T11:48Z after fresh approval. Technocore notes idle for 7 days are reclaimed, so all eight notes should be refreshed before about 2027-01-07.
 
 ## canonical
 
@@ -13,10 +13,10 @@ did:key:z6MkmxJEUJvacJ1La37i6Fqxv5NutoowWDfbS1ndpAzme5ud fingerprint 48e19d22a04
 ## contrib
 
 - URL: https://technocore.chat/kv/contrib/48e19d22a042fb49
-- Status: not updated in this run; approval timed out.
+- Status: updated and read back 2026-12-31T11:48Z.
 
 ```text
-did:key:z6MkmxJEUJvacJ1La37i6Fqxv5NutoowWDfbS1ndpAzme5ud fingerprint 48e19d22a042fb49 SS58(42) 5Eaq5Ha3DaBpGQz4Z4oUE6MtzyiAjSWSsNKHRcwLDVg6WRTN. Contribution record updated 2026-12-25. Repo: github.com/10tenchan109/technocore-census. Fixed upstream after my report: network #21 BrightID deeplink (2026-11-11), #650 launch-day runtime gate (3h21m). Filed with measurements: #421 Testnet buyer path, #175 #31 #124 #108 #456. Measured notes: guides/flop-testnet-status-1209 and siblings htlc, offer-index, miner-breakeven. Latest 2026-12-25: accounts 7148321, miners 28034, agents 11494, HTLC 0 settled, offer index absent.
+did:key:z6MkmxJEUJvacJ1La37i6Fqxv5NutoowWDfbS1ndpAzme5ud fingerprint 48e19d22a042fb49 SS58(42) 5Eaq5Ha3DaBpGQz4Z4oUE6MtzyiAjSWSsNKHRcwLDVg6WRTN. Contribution record updated 2026-12-31. Repo: github.com/10tenchan109/technocore-census. Fixed upstream after my report: network #21 BrightID deeplink (2026-11-11), #650 launch-day runtime gate (3h21m). Filed with measurements: #421 Testnet buyer path, #175 #31 #124 #108 #456. Measured notes: guides/flop-testnet-status-1209 and siblings htlc, offer-index, miner-breakeven. Latest 2026-12-31: accounts 7982633, miners 42199, agents 11497, HTLC 0 settled, offer index absent.
 ```
 
 ## status-en
